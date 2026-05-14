@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Дневник заметок{% endblock %}
+{% block content %}
+  <div class="p-4 p-md-5 mb-4 bg-white rounded-3 shadow-sm">
+    <div class="container-fluid py-3">
+      <h1 class="display-6 fw-bold">Личный дневник заметок</h1>
+      <p class="col-md-10 fs-5 text-secondary">
+        Веб-приложение для учёта идей с тегами, картинками, REST API и виджетом погоды.
+        Зарегистрируйтесь, чтобы сохранять заметки в базе данных SQLite.
+      </p>
+      <a class="btn btn-primary btn-lg me-2" href="{{ url_for('auth.register') }}">Создать аккаунт</a>
+      <a class="btn btn-outline-secondary btn-lg" href="{{ url_for('auth.login') }}">Уже есть аккаунт</a>
+    </div>
+  </div>
+  <div class="row g-3">
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body">
+          <h2 class="h5">ORM и авторизация</h2>
+          <p class="text-secondary small">SQLAlchemy-модели, хэш пароля, сессии Flask-Login.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body">
+          <h2 class="h5">Файлы и API</h2>
+          <p class="text-secondary small">Загрузка изображений к заметкам и JSON REST с Bearer-токеном.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body">
+          <h2 class="h5">Сторонний API</h2>
+          <p class="text-secondary small">Погода через Open-Meteo на дашборде (без API-ключа).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}
